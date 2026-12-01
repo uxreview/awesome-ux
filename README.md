@@ -73,6 +73,7 @@
 - [Hotjar](https://www.hotjar.com) Heatmaps, user flow recordings and conversion funnels - built into your product.
 - [Hubble](https://hubble.team) a unified tool for prototype testing and user research
 - [Maze](https://maze.design) user testing and usability research platform
+- [Choice Overload Test Kit](https://www.uiuxacademy.com/post/choice-overload-test-kit) A practical UX testing kit for evaluating choice overload and Hick's Law in digital interfaces.
 
 ## UX/UI/Product & Design Feedback
 
