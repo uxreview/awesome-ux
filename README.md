@@ -49,6 +49,7 @@
 - [InVision Studio](https://www.invisionapp.com/studio) Having it's strengths more on the prototyping part.
 - [Marvel](https://marvelapp.com/) The new kid on the block
 - [Sketch](https://sketchapp.com) The mother of modern Design tools.
+- [Kite (kite.new)](https://kite.new) Agent-first design tool where humans and AI agents edit the same HTML/CSS canvas; hosted MCP server
 
 ## Prototyping Tools
 
