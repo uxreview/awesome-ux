@@ -50,7 +50,9 @@
 - [Marvel](https://marvelapp.com/) The new kid on the block
 - [Sketch](https://sketchapp.com) The mother of modern Design tools.
 
-- [PixelArtHive](https://pixelarthive.com) Free browser-based pixel-art tools for converting images and upscaling pixel-art sprites; processing runs locally.\n\n## Prototyping Tools
+- [PixelArtHive](https://pixelarthive.com) Free browser-based pixel-art tools for converting images and upscaling pixel-art sprites; processing runs locally.
+
+## Prototyping Tools
 
 - [Figma](https://figma.com) A design tool that focusses on collaboration and prototyping
 - [InVision](https://www.invisionapp.com) One of the first online prototype solutions.
