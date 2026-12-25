@@ -70,6 +70,7 @@
 ## User Testing Tools
 
 - [Applause](https://www.applause.com) Crowd testing provider
+- [Cotton for UX Researchers](https://www.heycotton.app/for/ux-researchers) Interviews noted, themes counted, findings on a board.
 - [Hotjar](https://www.hotjar.com) Heatmaps, user flow recordings and conversion funnels - built into your product.
 - [Hubble](https://hubble.team) a unified tool for prototype testing and user research
 - [Maze](https://maze.design) user testing and usability research platform
